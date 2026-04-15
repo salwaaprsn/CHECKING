@@ -1,0 +1,36 @@
+{
+    "sparepart": {
+        "title": "PEMERIKSAAN KONDISI RAK",
+        "area_name": "Sparepart I",
+        "items": [
+            {"name": "Bracing atau Penguat Antar Rak", "kondisi": "Ada, terpasang, lurus, kuat"},
+            {"name": "Layer", "kondisi": "Terpasang, rata, komplit"},
+            {"name": "Siku-siku", "kondisi": "Terpasang kuat"},
+            {"name": "Kaki Rak", "kondisi": "Terpasang kuat ke tembok menggunakan baut pengunci"},
+            {"name": "Mur dan Baut Pengunci", "kondisi": "Terpasang kuat"},
+            {"name": "Las-lasan", "kondisi": "Kuat tidak retak"},
+            {"name": "Frame atau Tiang", "kondisi": "Baik tidak bengkok"},
+            {"name": "Status dan Kapasitas", "kondisi": "Ada, jelas, sesuai"},
+            {"name": "Waterpass atau Bandul Lot", "kondisi": "Ada terpasang"}
+        ]
+    },
+    "chemical": {
+        "title": "PEMERIKSAAN KONDISI GUDANG",
+        "area_name": "Gudang Chemical Maintenance",
+        "items": [
+            {"name": "Saber Oil Absorbent Pad 200 (SO200-PD)", "jumlah": "13 Sheets"},
+            {"name": "Saber Oil Absorbent Boom 650 (SO650-SB)", "jumlah": "2 Pcs"},
+            {"name": "Cleaning Wipes", "jumlah": "10 Sheets"},
+            {"name": "Chemical Resistant Gloves", "jumlah": "1 Pair"},
+            {"name": "Safety Goggle", "jumlah": "1 Pcs"},
+            {"name": "Disposable Mask", "jumlah": "1 Pcs"},
+            {"name": "Chemical Disposable Bag + Cable Ties", "jumlah": "2 Pcs"},
+            {"name": "Usage Instruction Card", "jumlah": "1 Pcs"},
+            {"name": "Placement Sticker", "jumlah": "1 Pcs"},
+            {"name": "Seal Sticker", "jumlah": "2 Pcs"},
+            {"name": "Apron", "jumlah": "1 Pcs"},
+            {"name": "Granule Super Absorbent", "jumlah": "0.5 Liter"},
+            {"name": "Broom + Dustpan", "jumlah": "1 Set"}
+        ]
+    }
+}
